@@ -1,4 +1,5 @@
-const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+const DEFAULT_PROD_API = import.meta.env.PROD ? 'https://expense-tracker-new-pnrm.onrender.com' : '';
+const API_BASE = (import.meta.env.VITE_API_URL || DEFAULT_PROD_API).replace(/\/$/, '');
 
 /**
  * Sends a JSON API request and normalizes backend error responses.
